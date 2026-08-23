@@ -3,39 +3,52 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#06000f">
   <title>Purrjump</title>
   <meta name="description" content="Purrjump is an endless cat climb for iPhone and Android: one input, sub-minute runs, combo landings. Free, no ads, no in-app purchases.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <header>
+  <header class="space">
+    <img class="px star" src="assets/star.png" style="left:8%;top:40px;animation-delay:0s" alt=""><img class="px star" src="assets/star.png" style="left:22%;top:120px;animation-delay:1.2s" alt=""><img class="px star" src="assets/star.png" style="left:37%;top:30px;animation-delay:0.4s" alt=""><img class="px star" src="assets/star.png" style="left:55%;top:90px;animation-delay:2s" alt=""><img class="px star" src="assets/star.png" style="left:70%;top:50px;animation-delay:0.8s" alt=""><img class="px star" src="assets/star.png" style="left:84%;top:140px;animation-delay:1.6s" alt=""><img class="px star" src="assets/star.png" style="left:93%;top:70px;animation-delay:0.2s" alt=""><img class="px star" src="assets/star.png" style="left:48%;top:160px;animation-delay:1.1s" alt="">
+    <div class="hero">
+      <p class="eyebrow">iOS and Android</p>
       <h1>Purrjump</h1>
-      <p class="tagline">Endless Cat Climb</p>
-    </header>
-
-    <p>A pixel-art cat bounces up a tower of kitchen shelves, rooftops and
-    sky. Hold left or right to steer; land near the centre of a shelf to
-    build a combo that multiplies your score and coins. Runs last under a
-    minute and restart in one tap.</p>
-
-    <p>Purrjump is free for everyone, forever: no ads, no in-app purchases,
-    no account.</p>
-
-    <section class="card" id="support">
-      <h2>Support</h2>
-      <p>Questions, bug reports and feedback: <a href="mailto:khiet.le@neconote.com">khiet.le@neconote.com</a>.</p>
-      <p>Please include your device model and OS version when reporting a bug.</p>
+      <p class="tag">Endless cat climb</p>
+      <p class="meta">One input. Sub-minute runs. Six cats to collect.</p>
+    </div>
+    <div class="floaters" aria-hidden="true"><img class="px float1" src="assets/cat-squidly-idle.png" width="64" alt=""><img class="px float2" src="assets/cat-diamond-idle.png" width="56" alt=""><span class="bug bs" aria-hidden="true"><img class="px f0" src="assets/space-bug-0.png" alt=""><img class="px f1" src="assets/space-bug-1.png" alt=""></span></div>
+  </header>
+  <main>
+    <section id="about" class="band tile-sky" style="--sky:#3a4a78">
+      <div class="metres">750 m</div>
+      <div class="shelfhead shelf-sky"><h2>The game</h2><span class="bug bh" aria-hidden="true"><img class="px f0" src="assets/sky-bug-0.png" alt=""><img class="px f1" src="assets/sky-bug-1.png" alt=""></span></div>
+      <div class="card">
+        <p>A pixel-art cat bounces up a tower of kitchen shelves, rooftops and sky. Hold left or right to steer; land near the centre of a shelf to build a combo that multiplies your score and coins. Runs last under a minute and restart in one tap.</p>
+        <p>Purrjump is free for everyone, forever: no ads, no in-app purchases, no account.</p>
+      </div>
     </section>
-
-    <nav>
-      <a href="privacy/">Privacy policy</a>
-    </nav>
-
-    <footer>
-      <p>&copy; 2026 EHO LIMITED. Purrjump is published by EHO LIMITED.</p>
-    </footer>
+    <section id="support" class="band tile-rooftops" style="--sky:#6b3f6e">
+      <div class="metres">500 m</div>
+      <div class="shelfhead shelf-rooftops"><h2>Support</h2><span class="bug bh" aria-hidden="true"><img class="px f0" src="assets/rooftops-bug-0.png" alt=""><img class="px f1" src="assets/rooftops-bug-1.png" alt=""></span></div>
+      <div class="card">
+        <p>Questions, bug reports and feedback: <a href="mailto:khiet@outlook.com">khiet@outlook.com</a>.</p>
+        <p>Please include your device model and OS version when reporting a bug.</p>
+      </div>
+    </section>
+    <section id="privacy" class="band tile-kitchen" style="--sky:#3a7a76">
+      <div class="metres">250 m</div>
+      <div class="shelfhead shelf-kitchen"><h2>Privacy</h2><span class="bug bh" aria-hidden="true"><img class="px f0" src="assets/kitchen-bug-0.png" alt=""><img class="px f1" src="assets/kitchen-bug-1.png" alt=""></span></div>
+      <div class="card">
+        <p>Purrjump collects anonymous usage statistics and crash reports, and nothing else. <a href="privacy/">Read the privacy policy</a>.</p>
+      </div>
+    </section>
   </main>
+  <footer class="counter">
+    <div class="cats" aria-hidden="true"><span class="catstand"><img class="px " src="assets/cat-ginger-idle.png" width="48" alt=""></span><span class="catstand"><img class="px " src="assets/cat-shadow-idle.png" width="48" alt=""></span><span class="catstand"><img class="px " src="assets/cat-snow-idle.png" width="48" alt=""></span><span class="catstand"><img class="px " src="assets/cat-oyaji-idle.png" width="48" alt=""></span><span class="catstand"><img class="px " src="assets/cat-diamond-idle.png" width="48" alt=""></span><span class="catstand"><img class="px " src="assets/cat-squidly-idle.png" width="48" alt=""></span></div>
+    <div class="counter-top"></div>
+    <div class="counter-text"><a href="privacy/">Privacy policy</a> &middot; &copy; 2026 Khiet Le</div>
+  </footer>
 </body>
 </html>
